@@ -1,0 +1,64 @@
+{
+  "test_cases": [
+    {
+      "id": 1,
+      "domain": "Criminal Law - Murder",
+      "title": "Attempt to Murder Bail Application",
+      "description": "My brother was arrested by police under Section 307 IPC for allegedly stabbing his neighbor during a fight. He claims it was self-defense. The incident happened 2 weeks ago. He has no prior criminal record. We need to file for bail under CrPC 437. The police have not produced the weapon yet and there are no independent witnesses."
+    },
+    {
+      "id": 2,
+      "domain": "Family Law - Divorce",
+      "title": "WhatsApp Triple Talaq Case",
+      "description": "My husband sent me a WhatsApp message saying 'I divorce you' three times last month. We were married for 5 years under Muslim law. I have the screenshots. He now refuses to pay maintenance. I want to challenge the validity of this divorce under the Muslim Women (Protection of Rights on Marriage) Act 2019 and claim maintenance under Section 125 CrPC."
+    },
+    {
+      "id": 3,
+      "domain": "Labor Law - Wrongful Termination",
+      "title": "POSH Retaliation Case",
+      "description": "I was terminated from my IT company 2 weeks after filing a sexual harassment complaint against my manager under POSH Act 2013. The company claims it was due to performance issues but my last 3 performance reviews were excellent. I want to quash the termination order and seek reinstatement with back wages."
+    },
+    {
+      "id": 4,
+      "domain": "Property Law - Land Dispute",
+      "title": "Inheritance and Partition Suit",
+      "description": "My father passed away without a will 6 months ago, leaving 5 acres of agricultural land. I have 2 brothers and 1 sister. My eldest brother claims the entire property citing his 'elder son' status and has been collecting all rental income. I want to file for partition and equal share under Hindu Succession Act 1956."
+    },
+    {
+      "id": 5,
+      "domain": "Contract Law - Breach",
+      "title": "Construction Contract Breach",
+      "description": "I hired a construction company to build my house for 50 lakhs with 12 months completion time. It's been 18 months and only 60% work is done. The contract had penalty clauses for delay. I've paid 35 lakhs already. The company is now demanding 15 lakhs more citing 'cost escalation'. I want to terminate the contract and claim damages."
+    },
+    {
+      "id": 6,
+      "domain": "Consumer Law - Defective Product",
+      "title": "Car Manufacturing Defect",
+      "description": "I purchased a new car for 15 lakhs 8 months ago. The car has had persistent engine problems - 5 breakdowns so far. The dealership has failed to fix it despite 4 repair attempts. The car is under warranty. I want a replacement vehicle or full refund under Consumer Protection Act 2019."
+    },
+    {
+      "id": 7,
+      "domain": "Constitutional Law - Fundamental Rights",
+      "title": "Right to Education Denial",
+      "description": "My 8-year-old daughter was denied admission to the local government school because we don't have a permanent residence certificate. We've been living in this area for 3 years as tenants. The school claims RTE Act 2009 only applies to children with domicile certificates. This is violating her fundamental right to education under Article 21A."
+    },
+    {
+      "id": 8,
+      "domain": "Corporate Law - Oppression",
+      "title": "Minority Shareholder Oppression",
+      "description": "I hold 15% shares in a private limited company. The majority shareholders (85%) have been excluding me from board meetings, not declaring dividends despite profits, and diverting company funds to their personal businesses. I want to file a petition under Section 241 of Companies Act 2013 for oppression and mismanagement."
+    },
+    {
+      "id": 9,
+      "domain": "Environmental Law - Pollution",
+      "title": "Factory Pollution Complaint",
+      "description": "A chemical factory near our residential area is releasing toxic fumes and dumping waste into the local river. 20+ residents have developed respiratory issues. The factory operates without proper environmental clearance. We want to file a PIL under Environmental Protection Act 1986 and seek closure of the factory."
+    },
+    {
+      "id": 10,
+      "domain": "Cyber Law - Online Fraud",
+      "title": "Cryptocurrency Investment Fraud",
+      "description": "I invested 10 lakhs in a cryptocurrency scheme through an online platform that promised 50% returns in 3 months. The platform has now disappeared with my money. I have transaction records and WhatsApp chats with the 'investment advisor'. I want to file a case under IT Act 2000 and seek recovery of my funds."
+    }
+  ]
+}

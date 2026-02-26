@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>⚖️ Legal Case Argument Generator</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="print-styles.css" media="print">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+</head>
+<body>
+    <div class="app-container">
+        <!-- Sidebar -->
+        <aside class="sidebar">
+            <div class="logo">
+                <span class="logo-icon">⚖️</span>
+                <span class="logo-text">LegalAI</span>
+            </div>
+            
+            <div class="sidebar-section">
+                <h3>📁 Case Files</h3>
+                <div class="file-upload-area" id="fileUploadArea">
+                    <input type="file" id="fileInput" multiple accept=".pdf,.doc,.docx,.txt">
+                    <div class="upload-placeholder">
+                        <span class="upload-icon">📎</span>
+                        <p>Drop files here or click to upload</p>
+                        <small>PDF, DOC, DOCX, TXT</small>
+                    </div>
+                </div>
+                <div class="file-list" id="fileList"></div>
+            </div>
+            
+            <div class="sidebar-section">
+                <h3>💬 Chat History</h3>
+                <div class="chat-history" id="chatHistory">
+                    <div class="history-item active" data-case-id="new">
+                        <span class="history-icon">➕</span>
+                        <span>New Case</span>
+                    </div>
+                </div>
+            </div>
+        </aside>
+
+        <!-- Main Content -->
+        <main class="main-content">
+            <!-- Header -->
+            <header class="header">
+                <h1>Legal Case Argument Generator</h1>
+                <p class="subtitle">Multi-Agent System: Petitioner → Respondent → Judge</p>
+            </header>
+
+            <!-- Input Section -->
+            <section class="input-section">
+                <div class="input-container">
+                    <textarea 
+                        id="caseInput" 
+                        placeholder="Describe your legal case here... (e.g., 'A woman was terminated after complaining about sexual harassment by her manager')"
+                        rows="4"
+                    ></textarea>
+                    <div class="input-actions">
+                        <button class="btn btn-secondary" id="clearBtn">Clear</button>
+                        <button class="btn btn-primary" id="analyzeBtn">
+                            <span class="btn-icon">⚖️</span>
+                            Analyze Case
+                        </button>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Loading State -->
+            <div class="loading-state" id="loadingState" style="display: none;">
+                <div class="spinner"></div>
+                <p>Generating legal arguments...</p>
+                <div class="progress-steps">
+                    <div class="step" id="step1">📝 Petitioner Arguments</div>
+                    <div class="step" id="step2">🔴 Respondent Counter-Arguments</div>
+                    <div class="step" id="step3">⚖️ Judicial Evaluation</div>
+                </div>
+            </div>
+
+            <!-- Results Section -->
+            <section class="results-section" id="resultsSection" style="display: none;">
+                <!-- Summary Card -->
+                <div class="summary-card">
+                    <h2>Case Summary</h2>
+                    <div class="summary-stats">
+                        <div class="stat">
+                            <span class="stat-value" id="petitionerScore">0</span>
+                            <span class="stat-label">Petitioner Strength</span>
+                        </div>
+                        <div class="stat winner" id="winnerStat">
+                            <span class="stat-value" id="predictedWinner">-</span>
+                            <span class="stat-label">Predicted Winner</span>
+                        </div>
+                        <div class="stat">
+                            <span class="stat-value" id="respondentScore">0</span>
+                            <span class="stat-label">Respondent Strength</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Arguments Grid -->
+                <div class="arguments-grid">
+                    <!-- Petitioner Column -->
+                    <div class="argument-column petitioner">
+                        <div class="column-header">
+                            <span class="column-icon">🟢</span>
+                            <h3>Petitioner (Pro)</h3>
+                            <span class="strength-badge" id="petitionerBadge">0/100</span>
+                        </div>
+                        <div class="strategy-box" id="petitionerStrategy"></div>
+                        <div class="arguments-list" id="petitionerArguments"></div>
+                    </div>
+
+                    <!-- Judge Column -->
+                    <div class="argument-column judge">
+                        <div class="column-header">
+                            <span class="column-icon">⚖️</span>
+                            <h3>Judicial Evaluation</h3>
+                        </div>
+                        <div class="verdict-box" id="verdictBox"></div>
+                        <div class="citations-box">
+                            <h4>📚 Citation Verification</h4>
+                            <div id="citationList"></div>
+                        </div>
+                        <div class="loopholes-box">
+                            <h4>🔍 Loop Holes Found</h4>
+                            <div id="loopholesList"></div>
+                        </div>
+                    </div>
+
+                    <!-- Respondent Column -->
+                    <div class="argument-column respondent">
+                        <div class="column-header">
+                            <span class="column-icon">🔴</span>
+                            <h3>Respondent (Con)</h3>
+                            <span class="strength-badge" id="respondentBadge">0/100</span>
+                        </div>
+                        <div class="strategy-box" id="respondentStrategy"></div>
+                        <div class="arguments-list" id="respondentArguments"></div>
+                    </div>
+                </div>
+
+                <!-- Action Buttons -->
+                <div class="results-actions">
+                    <button class="btn btn-secondary" id="exportJsonBtn">📄 Export JSON</button>
+                    <button class="btn btn-secondary" id="exportPdfBtn">📑 Export PDF</button>
+                    <button class="btn btn-primary" id="newCaseBtn">➕ New Case</button>
+                </div>
+            </section>
+        </main>
+    </div>
+
+    <!-- Toast Notifications -->
+    <div class="toast-container" id="toastContainer"></div>
+
+    <script src="app.js"></script>
+</body>
+</html>
